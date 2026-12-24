@@ -205,8 +205,8 @@ st.pyplot(fig, use_container_width=True)
 plt.close(fig)
 
 # 9. Thông tin người tạo (điền thông tin cá nhân trước khi nộp).
-TEN_NGUOI_TAO = "[ĐIỀN HỌ VÀ TÊN]"
-MSSV_NGUOI_TAO = "[ĐIỀN MSSV]"
+TEN_NGUOI_TAO = "[Phạm Hoàng Lam]"
+MSSV_NGUOI_TAO = "[044208000134]"
 st.divider()
 st.markdown(
     f'<div class="footer">Người tạo ứng dụng: {TEN_NGUOI_TAO} '
